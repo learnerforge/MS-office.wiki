@@ -1,0 +1,7 @@
+# Ignore everything except .md files and .git
+*
+!.gitignore
+!*.md
+!_Header.md
+!_Footer.md
+!_Sidebar.md
